@@ -1,0 +1,5 @@
+Working directory:
+/home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_1
+
+rm -f pingpong_MPI
+mpicc -g -Wall -o pingpong_MPI pingpong_MPI.c
