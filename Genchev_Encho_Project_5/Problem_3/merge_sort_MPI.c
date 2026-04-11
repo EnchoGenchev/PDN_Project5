@@ -9,7 +9,7 @@
 
 // to read in file
 float* read_input(FILE* inputFile, int n_items);
-int cmpfloat(const void* a, const void* b); // Changed return type to int
+int cmpfloat(const void* a, const void* b); //changed return to int
 
 /* Main Program -------------- */
 int main (int argc, char *argv[])

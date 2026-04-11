@@ -16,9 +16,9 @@
 #SBATCH --mail-user=youremail@ou.edu
 #SBATCH --mail-type=ALL
 #
-#SBATCH --chdir=/home/oucspdnta/current/ta_only/Autograding/testing/Project_5/BrandtParker_Project_5/
-#SBATCH --output=/home/oucspdnta/current/ta_only/Autograding/testing/Project_5/BrandtParker_Project_5/output/autograding_%J_stdout.txt
-#SBATCH --error=/home/oucspdnta/current/ta_only/Autograding/testing/Project_5/BrandtParker_Project_5/output/autograding_%J_stderr.txt
+#SBATCH --chdir=/home/oucspdn019/Project_5/Genchev_Encho_Project_5
+#SBATCH --output=/home/oucspdn019/Project_5/Genchev_Encho_Project_5/output/autograding_%J_stdout.txt
+#SBATCH --error=/home/oucspdn019/Project_5/Genchev_Encho_Project_5/output/autograding_%J_stderr.txt
 
 #################################################
 

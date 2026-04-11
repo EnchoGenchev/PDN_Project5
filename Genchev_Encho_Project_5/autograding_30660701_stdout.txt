@@ -1,0 +1,171 @@
+[32mAutograding for Project 5:
+[0m
+[32mAutograding for Project 5 Problem 2:
+[0m
+[32m --> Test dir: /home/oucspdn019/Project_5/test_data/Vectors[0m
+[32m --> Project dir: /home/oucspdn019/Project_5/Genchev_Encho_Project_5[0m
+mpicc -g -Wall -o dot_product_MPI dot_product_MPI.c
+[32mTesting for dot_product_MPI's output: /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_2/result_2p_18.csv[0m
+(cd /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_2 && ./dot_product_MPI 262144 /home/oucspdn019/Project_5/test_data/Vectors/vec1_2^18.csv /home/oucspdn019/Project_5/test_data/Vectors/vec2_2^18.csv /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_2/result_2p_18.csv /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_2/time_2p_18.csv)
+DP: 653788263.457068
+[93mTesting approximate values...[0m
+[93m    Test result 0 = 1[0m
+[93m    Time result 0 = 0.003212614s
+[0m
+mpicc -g -Wall -o dot_product_MPI dot_product_MPI.c
+[32mTesting for dot_product_MPI's output: /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_2/result_4p_18.csv[0m
+(cd /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_2 && ./dot_product_MPI 262144 /home/oucspdn019/Project_5/test_data/Vectors/vec1_2^18.csv /home/oucspdn019/Project_5/test_data/Vectors/vec2_2^18.csv /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_2/result_4p_18.csv /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_2/time_4p_18.csv)
+DP: 653788263.457068
+[93mTesting approximate values...[0m
+[93m    Test result 0 = 1[0m
+[93m    Time result 0 = 0.003198751s
+[0m
+mpicc -g -Wall -o dot_product_MPI dot_product_MPI.c
+[32mTesting for dot_product_MPI's output: /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_2/result_8p_18.csv[0m
+(cd /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_2 && ./dot_product_MPI 262144 /home/oucspdn019/Project_5/test_data/Vectors/vec1_2^18.csv /home/oucspdn019/Project_5/test_data/Vectors/vec2_2^18.csv /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_2/result_8p_18.csv /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_2/time_8p_18.csv)
+DP: 653788263.457068
+[93mTesting approximate values...[0m
+[93m    Test result 0 = 1[0m
+[93m    Time result 0 = 0.003189814s
+[0m
+mpicc -g -Wall -o dot_product_MPI dot_product_MPI.c
+[32mTesting for dot_product_MPI's output: /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_2/result_2p_19.csv[0m
+(cd /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_2 && ./dot_product_MPI 524288 /home/oucspdn019/Project_5/test_data/Vectors/vec1_2^19.csv /home/oucspdn019/Project_5/test_data/Vectors/vec2_2^19.csv /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_2/result_2p_19.csv /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_2/time_2p_19.csv)
+DP: 1309786270.380988
+[93mTesting approximate values...[0m
+[93m    Test result 0 = 1[0m
+[93m    Time result 0 = 0.006480327s
+[0m
+mpicc -g -Wall -o dot_product_MPI dot_product_MPI.c
+[32mTesting for dot_product_MPI's output: /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_2/result_4p_19.csv[0m
+(cd /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_2 && ./dot_product_MPI 524288 /home/oucspdn019/Project_5/test_data/Vectors/vec1_2^19.csv /home/oucspdn019/Project_5/test_data/Vectors/vec2_2^19.csv /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_2/result_4p_19.csv /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_2/time_4p_19.csv)
+DP: 1309786270.380988
+[93mTesting approximate values...[0m
+[93m    Test result 0 = 1[0m
+[93m    Time result 0 = 0.006434087s
+[0m
+mpicc -g -Wall -o dot_product_MPI dot_product_MPI.c
+[32mTesting for dot_product_MPI's output: /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_2/result_8p_19.csv[0m
+(cd /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_2 && ./dot_product_MPI 524288 /home/oucspdn019/Project_5/test_data/Vectors/vec1_2^19.csv /home/oucspdn019/Project_5/test_data/Vectors/vec2_2^19.csv /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_2/result_8p_19.csv /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_2/time_8p_19.csv)
+DP: 1309786270.380988
+[93mTesting approximate values...[0m
+[93m    Test result 0 = 1[0m
+[93m    Time result 0 = 0.006482362s
+[0m
+mpicc -g -Wall -o dot_product_MPI dot_product_MPI.c
+[32mTesting for dot_product_MPI's output: /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_2/result_2p_20.csv[0m
+(cd /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_2 && ./dot_product_MPI 1048576 /home/oucspdn019/Project_5/test_data/Vectors/vec1_2^20.csv /home/oucspdn019/Project_5/test_data/Vectors/vec2_2^20.csv /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_2/result_2p_20.csv /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_2/time_2p_20.csv)
+DP: 2621151538.962958
+[93mTesting approximate values...[0m
+[93m    Test result 0 = 1[0m
+[93m    Time result 0 = 0.012942484s
+[0m
+mpicc -g -Wall -o dot_product_MPI dot_product_MPI.c
+[32mTesting for dot_product_MPI's output: /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_2/result_4p_20.csv[0m
+(cd /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_2 && ./dot_product_MPI 1048576 /home/oucspdn019/Project_5/test_data/Vectors/vec1_2^20.csv /home/oucspdn019/Project_5/test_data/Vectors/vec2_2^20.csv /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_2/result_4p_20.csv /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_2/time_4p_20.csv)
+DP: 2621151538.962958
+[93mTesting approximate values...[0m
+[93m    Test result 0 = 1[0m
+[93m    Time result 0 = 0.01264653s
+[0m
+mpicc -g -Wall -o dot_product_MPI dot_product_MPI.c
+[32mTesting for dot_product_MPI's output: /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_2/result_8p_20.csv[0m
+(cd /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_2 && ./dot_product_MPI 1048576 /home/oucspdn019/Project_5/test_data/Vectors/vec1_2^20.csv /home/oucspdn019/Project_5/test_data/Vectors/vec2_2^20.csv /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_2/result_8p_20.csv /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_2/time_8p_20.csv)
+DP: 2621151538.962958
+[93mTesting approximate values...[0m
+[93m    Test result 0 = 1[0m
+[93m    Time result 0 = 0.012665208s
+[0m
+[32mAutograding for Project 5 Problem 3:
+[0m
+[32m --> Test dir: /home/oucspdn019/Project_5/test_data/Vectors[0m
+[32m --> Project dir: /home/oucspdn019/Project_5/Genchev_Encho_Project_5[0m
+mpicc -g -Wall -o merge_sort_MPI merge_sort_MPI.c
+[32mTesting for merge_sort_MPI's output: /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_3/result_2p_18.csv[0m
+(cd /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_3 && ./merge_sort_MPI 262144 /home/oucspdn019/Project_5/test_data/Vectors/vec1_2^18.csv /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_3/result_2p_18.csv /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_3/time_2p_18.csv)
+[93mTesting approximate values...[0m
+[93m    Test result 0 = 1[0m
+[93m    Time result 0 = 0.062571s
+[0m
+mpicc -g -Wall -o merge_sort_MPI merge_sort_MPI.c
+[32mTesting for merge_sort_MPI's output: /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_3/result_4p_18.csv[0m
+(cd /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_3 && ./merge_sort_MPI 262144 /home/oucspdn019/Project_5/test_data/Vectors/vec1_2^18.csv /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_3/result_4p_18.csv /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_3/time_4p_18.csv)
+[93mTesting approximate values...[0m
+[93m    Test result 0 = 1[0m
+[93m    Time result 0 = 0.062452s
+[0m
+mpicc -g -Wall -o merge_sort_MPI merge_sort_MPI.c
+[32mTesting for merge_sort_MPI's output: /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_3/result_8p_18.csv[0m
+(cd /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_3 && ./merge_sort_MPI 262144 /home/oucspdn019/Project_5/test_data/Vectors/vec1_2^18.csv /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_3/result_8p_18.csv /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_3/time_8p_18.csv)
+[93mTesting approximate values...[0m
+[93m    Test result 0 = 1[0m
+[93m    Time result 0 = 0.062576s
+[0m
+mpicc -g -Wall -o merge_sort_MPI merge_sort_MPI.c
+[32mTesting for merge_sort_MPI's output: /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_3/result_2p_19.csv[0m
+(cd /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_3 && ./merge_sort_MPI 262144 /home/oucspdn019/Project_5/test_data/Vectors/vec2_2^18.csv /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_3/result_2p_19.csv /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_3/time_2p_19.csv)
+[93mTesting approximate values...[0m
+[93m    Test result 0 = 1[0m
+[93m    Time result 0 = 0.062466s
+[0m
+mpicc -g -Wall -o merge_sort_MPI merge_sort_MPI.c
+[32mTesting for merge_sort_MPI's output: /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_3/result_4p_19.csv[0m
+(cd /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_3 && ./merge_sort_MPI 262144 /home/oucspdn019/Project_5/test_data/Vectors/vec2_2^18.csv /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_3/result_4p_19.csv /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_3/time_4p_19.csv)
+[93mTesting approximate values...[0m
+[93m    Test result 0 = 1[0m
+[93m    Time result 0 = 0.062591s
+[0m
+mpicc -g -Wall -o merge_sort_MPI merge_sort_MPI.c
+[32mTesting for merge_sort_MPI's output: /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_3/result_8p_19.csv[0m
+(cd /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_3 && ./merge_sort_MPI 262144 /home/oucspdn019/Project_5/test_data/Vectors/vec2_2^18.csv /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_3/result_8p_19.csv /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_3/time_8p_19.csv)
+[93mTesting approximate values...[0m
+[93m    Test result 0 = 1[0m
+[93m    Time result 0 = 0.062554s
+[0m
+mpicc -g -Wall -o merge_sort_MPI merge_sort_MPI.c
+[32mTesting for merge_sort_MPI's output: /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_3/result_2p_20.csv[0m
+(cd /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_3 && ./merge_sort_MPI 524288 /home/oucspdn019/Project_5/test_data/Vectors/vec1_2^19.csv /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_3/result_2p_20.csv /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_3/time_2p_20.csv)
+[93mTesting approximate values...[0m
+[93m    Test result 0 = 1[0m
+[93m    Time result 0 = 0.132067s
+[0m
+mpicc -g -Wall -o merge_sort_MPI merge_sort_MPI.c
+[32mTesting for merge_sort_MPI's output: /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_3/result_4p_20.csv[0m
+(cd /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_3 && ./merge_sort_MPI 524288 /home/oucspdn019/Project_5/test_data/Vectors/vec1_2^19.csv /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_3/result_4p_20.csv /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_3/time_4p_20.csv)
+[93mTesting approximate values...[0m
+[93m    Test result 0 = 1[0m
+[93m    Time result 0 = 0.132258s
+[0m
+mpicc -g -Wall -o merge_sort_MPI merge_sort_MPI.c
+[32mTesting for merge_sort_MPI's output: /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_3/result_8p_20.csv[0m
+(cd /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_3 && ./merge_sort_MPI 524288 /home/oucspdn019/Project_5/test_data/Vectors/vec1_2^19.csv /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_3/result_8p_20.csv /home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_3/time_8p_20.csv)
+[93mTesting approximate values...[0m
+[93m    Test result 0 = 1[0m
+[93m    Time result 0 = 0.132033s
+[0m
+[32mAutograding for Project 5 Problem 4:
+[0m
+[32m --> Test dir: /home/oucspdn019/Project_5/test_data/Problem_4[0m
+[32m --> Project dir: /home/oucspdn019/Project_5/Genchev_Encho_Project_5[0m
+[31mError making the program pi_MPI[0m
+[31mError making the program pi_MPI[0m
+[31mError making the program pi_MPI[0m
+[93m
+ Problem 2 Final Grades:[0m
+         P2-18-2th  P2-19-2th  P2-20-2th  ...  P2-18-8th  P2-19-8th  P2-20-8th
+student        1.0        1.0        1.0  ...        1.0        1.0        1.0
+
+[1 rows x 9 columns]
+[93m
+ Problem 3 Final Grades:[0m
+         P3-18-2th  P3-19-2th  P3-20-2th  ...  P3-18-8th  P3-19-8th  P3-20-8th
+student        1.0        1.0        1.0  ...        1.0        1.0        1.0
+
+[1 rows x 9 columns]
+[93m
+ Problem 4 Final Grades:[0m
+         P4-2th  P4-4th  P4-8th
+student     0.0     0.0     0.0
+[31m
+ --> 990/993 problems correct
+[0m
