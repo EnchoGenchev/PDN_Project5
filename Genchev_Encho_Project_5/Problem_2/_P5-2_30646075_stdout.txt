@@ -1,0 +1,8 @@
+Working directory:
+/home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_2
+
+rm -f dot_product_MPI
+mpicc -g -Wall -o dot_product_MPI dot_product_MPI.c
+DP in MPI: 653788263.457074
+DP in MPI: 1309786270.381008
+DP in MPI: 2621151538.963041

@@ -1,6 +1,6 @@
 #!/bin/bash
 #SBATCH --partition=oucspdn_cpu
-#SBATCH --nodes=2
+#SBATCH --nodes=1
 #SBATCH --ntasks=2
 #SBATCH --ntasks-per-node=1
 #SBATCH --time=00:15:00
