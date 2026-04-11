@@ -52,24 +52,23 @@ int main (int argc, char *argv[])
     local_start = MPI_Wtime();
 
     // TODO: implement solution here
-    // Step 2: Scatter the global array
     MPI_Scatter(global_array, local_n, MPI_FLOAT, local_array, local_n, MPI_FLOAT, 0, MPI_COMM_WORLD);
 
-    // Step 3: Sort local arrays
+    //sort local arrays
     qsort(local_array, local_n, sizeof(float), cmpfloat);
 
-    // Step 4: Tree Reduction Merge
+    //tree reduction merge
     int current_size = local_n;
     for (int step = 1; step < comm_size; step *= 2) {
         if (my_rank % (2 * step) == 0) {
             if (my_rank + step < comm_size) {
-                // Receiver
+                //receiver
                 float* neighbor_array = (float*)malloc(current_size * sizeof(float));
                 MPI_Recv(neighbor_array, current_size, MPI_FLOAT, my_rank + step, 0, MPI_COMM_WORLD, MPI_STATUS_IGNORE);
                 
                 float* merged_array = (float*)malloc(2 * current_size * sizeof(float));
                 
-                // Merge two sorted lists
+                //merge two sorted lists
                 int i = 0, j = 0, k = 0;
                 while (i < current_size && j < current_size) {
                     if (local_array[i] <= neighbor_array[j]) merged_array[k++] = local_array[i++];
@@ -84,10 +83,10 @@ int main (int argc, char *argv[])
                 current_size *= 2;
             }
         } else {
-            // Sender
+            //sender
             int target = my_rank - step;
             MPI_Send(local_array, current_size, MPI_FLOAT, target, 0, MPI_COMM_WORLD);
-            break; // This process is done
+            break; //process done
         }
     }
 
@@ -145,7 +144,6 @@ float* read_input(FILE* inputFile, int n_items) {
 } // Read Input //
 
 /* Cmp Float ----------------------------- */
-// Changed return type to int to satisfy qsort requirements
 int cmpfloat(const void* a, const void* b) {
     float fa = *(const float*)a;
     float fb = *(const float*)b;
