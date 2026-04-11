@@ -1,8 +1,0 @@
-To complete loading of the OneAPI compiler, you must run the following command:
-
-source "$ONEAPI/setvars.sh"
-
-
-The following have been reloaded with a version change:
-  1) binutils/2.38 => binutils/2.38-GCCcore-11.3.0
-
