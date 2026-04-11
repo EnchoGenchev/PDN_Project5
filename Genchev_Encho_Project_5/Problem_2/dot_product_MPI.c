@@ -104,7 +104,7 @@ int main (int argc, char *argv[])
         clock_gettime(CLOCK_REALTIME, &end);
         double time_spent = (end.tv_sec - start.tv_sec) + (end.tv_nsec - start.tv_nsec) / BILLION;
 
-        printf("DP in MPI: %lf\n", global_dot_product);
+        printf("DP: %lf\n", global_dot_product);
 
         // Print to output
         fprintf(outputFile, "%lf", global_dot_product);

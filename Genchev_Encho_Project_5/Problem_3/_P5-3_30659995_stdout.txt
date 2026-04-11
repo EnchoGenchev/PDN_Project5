@@ -1,0 +1,5 @@
+Working directory:
+/home/oucspdn019/Project_5/Genchev_Encho_Project_5/Problem_3
+
+rm -f merge_sort_MPI
+mpicc -g -Wall -o merge_sort_MPI merge_sort_MPI.c
